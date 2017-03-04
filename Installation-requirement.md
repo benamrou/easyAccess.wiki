@@ -8,7 +8,7 @@ The following development tools are required:
 (http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 ## Cordova & Ionic installation
-Installing Cordova on your platform (g for global)
+Using a command prompt or a terminal, Install Cordova on your platform (g for global) by typing:
 `$ npm install -g cordova` 
 
 Installing Ionic on your platform (g for global)
